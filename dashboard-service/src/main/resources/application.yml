@@ -1,0 +1,17 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: dashboard-service
+  datasource:
+    url: jdbc:mysql://localhost:3306/zorvyn_db?useSSL=false&serverTimezone=UTC
+    username: root
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: validate # CRITICAL: Validate only! We do NOT want this service altering the tables.
+    show-sql: true
+
+jwt:
+  secret: 404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970

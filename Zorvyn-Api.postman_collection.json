@@ -1,0 +1,2456 @@
+{
+  "info": {
+    "_postman_id": "f5990e13-fb06-497d-afa0-48950da6e4bb",
+    "name": "Zorvyn-Api",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "46691283"
+  },
+  "item": [
+    {
+      "name": "I-am",
+      "item": [
+        {
+          "name": "1: Create ADMIN User",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "1: Create ADMIN User",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"email\": \"admin1@zorvyn.io\",\n  \"password\": \"Pass123\",\n  \"role\": \"ADMIN\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/v1/auth/register",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "v1",
+                    "auth",
+                    "register"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 13:15:34 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"User registered successfully\",\n    \"data\": \"eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiQURNSU4iLCJpc0FjdGl2ZSI6dHJ1ZSwic3ViIjoiYTBiZmE5YjYtYjBkZC00NjdiLTk2ZWItMWI3MDZlMDU5YTFkIiwiaWF0IjoxNzc1MjIyMTM0LCJleHAiOjE3NzUzMDg1MzR9.X1iSH2MDwq-Fasy_aamvPpCWvQbFzGO3nz0yP54JrqI\",\n    \"timestamp\": \"2026-04-03T18:45:34.163799\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "2: Create ANALYST User",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "2: Create ANALYST User",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"email\": \"analyst1@zorvyn.io\",\n  \"password\": \"Pass123\",\n  \"role\": \"ANALYST\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/v1/auth/register",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "v1",
+                    "auth",
+                    "register"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 13:16:34 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"User registered successfully\",\n    \"data\": \"eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiQU5BTFlTVCIsImlzQWN0aXZlIjp0cnVlLCJzdWIiOiI0MDU3NjZjYy02MDNlLTRkMWItYjI1ZC1kYjAwNzY3MDA0NjIiLCJpYXQiOjE3NzUyMjIxOTQsImV4cCI6MTc3NTMwODU5NH0.WWvOC7YPbvzy8_JMhhWt2-fMt3NZzKDrZMibweSfWco\",\n    \"timestamp\": \"2026-04-03T18:46:34.740174\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "3: Create VIEWER User",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "3: Create VIEWER User",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"email\": \"viewer1@zorvyn.io\",\n  \"password\": \"Pass123\",\n  \"role\": \"VIEWER\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/v1/auth/register",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "v1",
+                    "auth",
+                    "register"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 13:17:27 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"User registered successfully\",\n    \"data\": \"eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiVklFV0VSIiwiaXNBY3RpdmUiOnRydWUsInN1YiI6IjhlNGZlZWQyLWVjNTAtNDYyYy05YzZjLWM5N2UxODg0ODIxNyIsImlhdCI6MTc3NTIyMjI0NywiZXhwIjoxNzc1MzA4NjQ3fQ.5Mz7_18LGyaslSGmtyIZbyk-hc1IvUm0SU87EJIZCcY\",\n    \"timestamp\": \"2026-04-03T18:47:27.736414\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "4a: Login as ADMIN",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "4a: Login as ADMIN",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"email\": \"admin1@zorvyn.io\",\n  \"password\": \"Pass123\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/v1/auth/login",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "v1",
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 17:42:18 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Login successful\",\n    \"data\": \"eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiQURNSU4iLCJpc0FjdGl2ZSI6dHJ1ZSwic3ViIjoiYTBiZmE5YjYtYjBkZC00NjdiLTk2ZWItMWI3MDZlMDU5YTFkIiwiaWF0IjoxNzc1MjM4MTM4LCJleHAiOjE3NzUzMjQ1Mzh9.AAD6WsvBtkrEtqyVA2YgPml1hwIV6mzgQx9vOzG_xT0\",\n    \"timestamp\": \"2026-04-03T23:12:18.503934\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Login as ANALYST",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Login as ANALYST",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"email\": \"analyst1@zorvyn.io\",\n  \"password\": \"Pass123\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/v1/auth/login",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "v1",
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 13:33:33 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Login successful\",\n    \"data\": \"eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiQU5BTFlTVCIsImlzQWN0aXZlIjp0cnVlLCJzdWIiOiI0MDU3NjZjYy02MDNlLTRkMWItYjI1ZC1kYjAwNzY3MDA0NjIiLCJpYXQiOjE3NzUyMjMyMTMsImV4cCI6MTc3NTMwOTYxM30.vgwMsKMiVIef5lMot5uakVnR-6XddDjw7nVZUw40Dwo\",\n    \"timestamp\": \"2026-04-03T19:03:33.483203\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "4c: Login as VIEWER",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "4c: Login as VIEWER",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"email\": \"viewer1@zorvyn.io\",\n  \"password\": \"Pass123\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/v1/auth/login",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "v1",
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 13:34:33 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Login successful\",\n    \"data\": \"eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiVklFV0VSIiwiaXNBY3RpdmUiOnRydWUsInN1YiI6IjhlNGZlZWQyLWVjNTAtNDYyYy05YzZjLWM5N2UxODg0ODIxNyIsImlhdCI6MTc3NTIyMzI3MywiZXhwIjoxNzc1MzA5NjczfQ.MMsUjBVH6SquL5duAQE6CM0Z_oDHzEw3b4YuRl3plX8\",\n    \"timestamp\": \"2026-04-03T19:04:33.127437\"\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "finance-service",
+      "item": [
+        {
+          "name": "Test 5: Admin Creates Record 1 (Income)",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Test 5: Admin Creates Record 1 (Income)",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"amount\": 85000.00,\n  \"type\": \"INCOME\",\n  \"category\": \"Salary\",\n  \"date\": \"2026-04-01\",\n  \"description\": \"Monthly Base\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8082/api/v1/records",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "v1",
+                    "records"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 13:37:41 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Record created successfully\",\n    \"data\": {\n        \"id\": \"838d96f7-cddb-40fc-b9b1-cc855e892b0b\",\n        \"userId\": \"a0bfa9b6-b0dd-467b-96eb-1b706e059a1d\",\n        \"amount\": 85000,\n        \"type\": \"INCOME\",\n        \"category\": \"Salary\",\n        \"date\": \"2026-04-01\",\n        \"description\": \"Monthly Base\",\n        \"deleted\": false\n    },\n    \"timestamp\": \"2026-04-03T19:07:41.561816\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Test 6: Admin Creates Record 2 (Expense)",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Test 6: Admin Creates Record 2 (Expense)",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"amount\": 1200.00,\n  \"type\": \"EXPENSE\",\n  \"category\": \"Rent\",\n  \"date\": \"2026-04-02\",\n  \"description\": \"Office Lease\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8082/api/v1/records",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "v1",
+                    "records"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 13:39:28 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Record created successfully\",\n    \"data\": {\n        \"id\": \"3a1fe914-9fa1-4aee-908d-00e2e5ef5e9e\",\n        \"userId\": \"a0bfa9b6-b0dd-467b-96eb-1b706e059a1d\",\n        \"amount\": 1200,\n        \"type\": \"EXPENSE\",\n        \"category\": \"Rent\",\n        \"date\": \"2026-04-02\",\n        \"description\": \"Office Lease\",\n        \"deleted\": false\n    },\n    \"timestamp\": \"2026-04-03T19:09:28.605487\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Test 7: Admin Creates Record 3 (Expense)",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Test 7: Admin Creates Record 3 (Expense)",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"amount\": 150.00,\n  \"type\": \"EXPENSE\",\n  \"category\": \"Software\",\n  \"date\": \"2026-04-03\",\n  \"description\": \"AWS Bill\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8082/api/v1/records",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "v1",
+                    "records"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 13:40:27 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Record created successfully\",\n    \"data\": {\n        \"id\": \"b5edb5af-6a02-4f4a-a5d0-46bf638abcce\",\n        \"userId\": \"a0bfa9b6-b0dd-467b-96eb-1b706e059a1d\",\n        \"amount\": 150,\n        \"type\": \"EXPENSE\",\n        \"category\": \"Software\",\n        \"date\": \"2026-04-03\",\n        \"description\": \"AWS Bill\",\n        \"deleted\": false\n    },\n    \"timestamp\": \"2026-04-03T19:10:27.07783\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Test 8: Validation Failure - Negative Amount",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Test 8: Validation Failure - Negative Amount",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"amount\": -50.00,\n  \"type\": \"EXPENSE\",\n  \"category\": \"Food\",\n  \"date\": \"2026-04-03\"\n}\n",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8082/api/v1/records",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "v1",
+                    "records"
+                  ]
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 13:42:09 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": false,\n    \"message\": \"Input validation failed\",\n    \"data\": {\n        \"amount\": \"Amount must be positive\"\n    },\n    \"timestamp\": \"2026-04-03T19:12:09.357192\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Test 10: RBAC Failure - Viewer Creates Record",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Test 10: RBAC Failure - Viewer Creates Record",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"amount\": 500.00,\n  \"type\": \"EXPENSE\",\n  \"category\": \"Food\",\n  \"date\": \"2026-04-03\",\n  \"description\": \"Team lunch\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8082/api/v1/records",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "v1",
+                    "records"
+                  ]
+                }
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 14:43:51 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": false,\n    \"message\": \"You do not have permission to perform this action\",\n    \"data\": null,\n    \"timestamp\": \"2026-04-03T20:13:51.156141\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Test 9:RBAC Failure - Analyst Creates Record",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Test 9:RBAC Failure - Analyst Creates Record",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"amount\": 500.00,\n  \"type\": \"EXPENSE\",\n  \"category\": \"Food\",\n  \"date\": \"2026-04-03\",\n  \"description\": \"Team lunch\"\n}\n",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8082/api/v1/records",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "v1",
+                    "records"
+                  ]
+                }
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 14:43:37 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": false,\n    \"message\": \"You do not have permission to perform this action\",\n    \"data\": null,\n    \"timestamp\": \"2026-04-03T20:13:37.702934\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Test 11: Admin Gets All Records",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Test 11: Admin Gets All Records",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/v1/records",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "v1",
+                    "records"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 13:47:16 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Records retrieved\",\n    \"data\": {\n        \"content\": [\n            {\n                \"id\": \"3a1fe914-9fa1-4aee-908d-00e2e5ef5e9e\",\n                \"userId\": \"a0bfa9b6-b0dd-467b-96eb-1b706e059a1d\",\n                \"amount\": 1200,\n                \"type\": \"EXPENSE\",\n                \"category\": \"Rent\",\n                \"date\": \"2026-04-02\",\n                \"description\": \"Office Lease\",\n                \"deleted\": false\n            },\n            {\n                \"id\": \"5700af6f-693c-45e6-84ff-af79e41c7cd2\",\n                \"userId\": \"8992b008-d26c-4dbd-a33c-b15d5af7904b\",\n                \"amount\": 150,\n                \"type\": \"EXPENSE\",\n                \"category\": \"Food\",\n                \"date\": \"2026-04-02\",\n                \"description\": null,\n                \"deleted\": false\n            },\n            {\n                \"id\": \"58201e70-07cd-4adf-8658-8343b46fea9d\",\n                \"userId\": \"ce6939a7-d467-4040-89c7-a461aa02e7c0\",\n                \"amount\": 85000,\n                \"type\": \"INCOME\",\n                \"category\": \"Salary\",\n                \"date\": \"2026-04-01\",\n                \"description\": \"Monthly compensation\",\n                \"deleted\": false\n            },\n            {\n                \"id\": \"672d6297-aaee-4a96-b045-cdbd817953ce\",\n                \"userId\": \"8992b008-d26c-4dbd-a33c-b15d5af7904b\",\n                \"amount\": 5000,\n                \"type\": \"INCOME\",\n                \"category\": \"Salary\",\n                \"date\": \"2026-04-01\",\n                \"description\": null,\n                \"deleted\": false\n            },\n            {\n                \"id\": \"838d96f7-cddb-40fc-b9b1-cc855e892b0b\",\n                \"userId\": \"a0bfa9b6-b0dd-467b-96eb-1b706e059a1d\",\n                \"amount\": 85000,\n                \"type\": \"INCOME\",\n                \"category\": \"Salary\",\n                \"date\": \"2026-04-01\",\n                \"description\": \"Monthly Base\",\n                \"deleted\": false\n            },\n            {\n                \"id\": \"9e678683-0c55-46dc-88d0-c96025be6414\",\n                \"userId\": \"8992b008-d26c-4dbd-a33c-b15d5af7904b\",\n                \"amount\": 1200,\n                \"type\": \"EXPENSE\",\n                \"category\": \"Rent\",\n                \"date\": \"2026-04-02\",\n                \"description\": null,\n                \"deleted\": false\n            },\n            {\n                \"id\": \"b5edb5af-6a02-4f4a-a5d0-46bf638abcce\",\n                \"userId\": \"a0bfa9b6-b0dd-467b-96eb-1b706e059a1d\",\n                \"amount\": 150,\n                \"type\": \"EXPENSE\",\n                \"category\": \"Software\",\n                \"date\": \"2026-04-03\",\n                \"description\": \"AWS Bill\",\n                \"deleted\": false\n            },\n            {\n                \"id\": \"e468284b-d786-4d13-a21e-d40fdbcf3b98\",\n                \"userId\": \"ce6939a7-d467-4040-89c7-a461aa02e7c0\",\n                \"amount\": 1550,\n                \"type\": \"EXPENSE\",\n                \"category\": \"Travel\",\n                \"date\": \"2026-04-03\",\n                \"description\": \"Updated flight cost due to baggage fees\",\n                \"deleted\": false\n            }\n        ],\n        \"empty\": false,\n        \"first\": true,\n        \"last\": true,\n        \"number\": 0,\n        \"numberOfElements\": 8,\n        \"pageable\": {\n            \"offset\": 0,\n            \"pageNumber\": 0,\n            \"pageSize\": 10,\n            \"paged\": true,\n            \"sort\": {\n                \"empty\": true,\n                \"sorted\": false,\n                \"unsorted\": true\n            },\n            \"unpaged\": false\n        },\n        \"size\": 10,\n        \"sort\": {\n            \"empty\": true,\n            \"sorted\": false,\n            \"unsorted\": true\n        },\n        \"totalElements\": 8,\n        \"totalPages\": 1\n    },\n    \"timestamp\": \"2026-04-03T19:17:16.093007\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Test 12: Analyst Gets All Records",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Test 12: Analyst Gets All Records",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/v1/records",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "v1",
+                    "records"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 13:48:41 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Records retrieved\",\n    \"data\": {\n        \"content\": [\n            {\n                \"id\": \"3a1fe914-9fa1-4aee-908d-00e2e5ef5e9e\",\n                \"userId\": \"a0bfa9b6-b0dd-467b-96eb-1b706e059a1d\",\n                \"amount\": 1200,\n                \"type\": \"EXPENSE\",\n                \"category\": \"Rent\",\n                \"date\": \"2026-04-02\",\n                \"description\": \"Office Lease\",\n                \"deleted\": false\n            },\n            {\n                \"id\": \"5700af6f-693c-45e6-84ff-af79e41c7cd2\",\n                \"userId\": \"8992b008-d26c-4dbd-a33c-b15d5af7904b\",\n                \"amount\": 150,\n                \"type\": \"EXPENSE\",\n                \"category\": \"Food\",\n                \"date\": \"2026-04-02\",\n                \"description\": null,\n                \"deleted\": false\n            },\n            {\n                \"id\": \"58201e70-07cd-4adf-8658-8343b46fea9d\",\n                \"userId\": \"ce6939a7-d467-4040-89c7-a461aa02e7c0\",\n                \"amount\": 85000,\n                \"type\": \"INCOME\",\n                \"category\": \"Salary\",\n                \"date\": \"2026-04-01\",\n                \"description\": \"Monthly compensation\",\n                \"deleted\": false\n            },\n            {\n                \"id\": \"672d6297-aaee-4a96-b045-cdbd817953ce\",\n                \"userId\": \"8992b008-d26c-4dbd-a33c-b15d5af7904b\",\n                \"amount\": 5000,\n                \"type\": \"INCOME\",\n                \"category\": \"Salary\",\n                \"date\": \"2026-04-01\",\n                \"description\": null,\n                \"deleted\": false\n            },\n            {\n                \"id\": \"838d96f7-cddb-40fc-b9b1-cc855e892b0b\",\n                \"userId\": \"a0bfa9b6-b0dd-467b-96eb-1b706e059a1d\",\n                \"amount\": 85000,\n                \"type\": \"INCOME\",\n                \"category\": \"Salary\",\n                \"date\": \"2026-04-01\",\n                \"description\": \"Monthly Base\",\n                \"deleted\": false\n            },\n            {\n                \"id\": \"9e678683-0c55-46dc-88d0-c96025be6414\",\n                \"userId\": \"8992b008-d26c-4dbd-a33c-b15d5af7904b\",\n                \"amount\": 1200,\n                \"type\": \"EXPENSE\",\n                \"category\": \"Rent\",\n                \"date\": \"2026-04-02\",\n                \"description\": null,\n                \"deleted\": false\n            },\n            {\n                \"id\": \"b5edb5af-6a02-4f4a-a5d0-46bf638abcce\",\n                \"userId\": \"a0bfa9b6-b0dd-467b-96eb-1b706e059a1d\",\n                \"amount\": 150,\n                \"type\": \"EXPENSE\",\n                \"category\": \"Software\",\n                \"date\": \"2026-04-03\",\n                \"description\": \"AWS Bill\",\n                \"deleted\": false\n            },\n            {\n                \"id\": \"e468284b-d786-4d13-a21e-d40fdbcf3b98\",\n                \"userId\": \"ce6939a7-d467-4040-89c7-a461aa02e7c0\",\n                \"amount\": 1550,\n                \"type\": \"EXPENSE\",\n                \"category\": \"Travel\",\n                \"date\": \"2026-04-03\",\n                \"description\": \"Updated flight cost due to baggage fees\",\n                \"deleted\": false\n            }\n        ],\n        \"empty\": false,\n        \"first\": true,\n        \"last\": true,\n        \"number\": 0,\n        \"numberOfElements\": 8,\n        \"pageable\": {\n            \"offset\": 0,\n            \"pageNumber\": 0,\n            \"pageSize\": 10,\n            \"paged\": true,\n            \"sort\": {\n                \"empty\": true,\n                \"sorted\": false,\n                \"unsorted\": true\n            },\n            \"unpaged\": false\n        },\n        \"size\": 10,\n        \"sort\": {\n            \"empty\": true,\n            \"sorted\": false,\n            \"unsorted\": true\n        },\n        \"totalElements\": 8,\n        \"totalPages\": 1\n    },\n    \"timestamp\": \"2026-04-03T19:18:41.903366\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Test 13:RBAC Failure - Viewer Views Ledger",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Test 13:RBAC Failure - Viewer Views Ledger",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/v1/records",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "v1",
+                    "records"
+                  ]
+                }
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 14:43:59 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": false,\n    \"message\": \"You do not have permission to perform this action\",\n    \"data\": null,\n    \"timestamp\": \"2026-04-03T20:13:59.223255\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Test 14: Filter by Type",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Test 14: Filter by Type",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/v1/records?type=EXPENSE",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "v1",
+                    "records"
+                  ],
+                  "query": [
+                    {
+                      "key": "type",
+                      "value": "EXPENSE"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 15:32:37 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Records retrieved\",\n    \"data\": {\n        \"content\": [\n            {\n                \"id\": \"3a1fe914-9fa1-4aee-908d-00e2e5ef5e9e\",\n                \"userId\": \"a0bfa9b6-b0dd-467b-96eb-1b706e059a1d\",\n                \"amount\": 1200,\n                \"type\": \"EXPENSE\",\n                \"category\": \"Rent\",\n                \"date\": \"2026-04-02\",\n                \"description\": \"Office Lease\",\n                \"deleted\": false\n            },\n            {\n                \"id\": \"5700af6f-693c-45e6-84ff-af79e41c7cd2\",\n                \"userId\": \"8992b008-d26c-4dbd-a33c-b15d5af7904b\",\n                \"amount\": 150,\n                \"type\": \"EXPENSE\",\n                \"category\": \"Food\",\n                \"date\": \"2026-04-02\",\n                \"description\": null,\n                \"deleted\": false\n            },\n            {\n                \"id\": \"9e678683-0c55-46dc-88d0-c96025be6414\",\n                \"userId\": \"8992b008-d26c-4dbd-a33c-b15d5af7904b\",\n                \"amount\": 1200,\n                \"type\": \"EXPENSE\",\n                \"category\": \"Rent\",\n                \"date\": \"2026-04-02\",\n                \"description\": null,\n                \"deleted\": false\n            },\n            {\n                \"id\": \"b5edb5af-6a02-4f4a-a5d0-46bf638abcce\",\n                \"userId\": \"a0bfa9b6-b0dd-467b-96eb-1b706e059a1d\",\n                \"amount\": 150,\n                \"type\": \"EXPENSE\",\n                \"category\": \"Software\",\n                \"date\": \"2026-04-03\",\n                \"description\": \"AWS Bill\",\n                \"deleted\": false\n            },\n            {\n                \"id\": \"e468284b-d786-4d13-a21e-d40fdbcf3b98\",\n                \"userId\": \"ce6939a7-d467-4040-89c7-a461aa02e7c0\",\n                \"amount\": 1550,\n                \"type\": \"EXPENSE\",\n                \"category\": \"Travel\",\n                \"date\": \"2026-04-03\",\n                \"description\": \"Updated flight cost due to baggage fees\",\n                \"deleted\": false\n            }\n        ],\n        \"empty\": false,\n        \"first\": true,\n        \"last\": true,\n        \"number\": 0,\n        \"numberOfElements\": 5,\n        \"pageable\": {\n            \"offset\": 0,\n            \"pageNumber\": 0,\n            \"pageSize\": 10,\n            \"paged\": true,\n            \"sort\": {\n                \"empty\": true,\n                \"sorted\": false,\n                \"unsorted\": true\n            },\n            \"unpaged\": false\n        },\n        \"size\": 10,\n        \"sort\": {\n            \"empty\": true,\n            \"sorted\": false,\n            \"unsorted\": true\n        },\n        \"totalElements\": 5,\n        \"totalPages\": 1\n    },\n    \"timestamp\": \"2026-04-03T21:02:37.046851\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Test 15:Multi-Filter Search",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Test 15:Multi-Filter Search",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/v1/records?type=EXPENSE&category=Software&date=2026-04-03&page=0&size=5",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "v1",
+                    "records"
+                  ],
+                  "query": [
+                    {
+                      "key": "type",
+                      "value": "EXPENSE"
+                    },
+                    {
+                      "key": "category",
+                      "value": "Software"
+                    },
+                    {
+                      "key": "date",
+                      "value": "2026-04-03"
+                    },
+                    {
+                      "key": "page",
+                      "value": "0"
+                    },
+                    {
+                      "key": "size",
+                      "value": "5"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 15:34:10 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Records retrieved\",\n    \"data\": {\n        \"content\": [\n            {\n                \"id\": \"b5edb5af-6a02-4f4a-a5d0-46bf638abcce\",\n                \"userId\": \"a0bfa9b6-b0dd-467b-96eb-1b706e059a1d\",\n                \"amount\": 150,\n                \"type\": \"EXPENSE\",\n                \"category\": \"Software\",\n                \"date\": \"2026-04-03\",\n                \"description\": \"AWS Bill\",\n                \"deleted\": false\n            }\n        ],\n        \"empty\": false,\n        \"first\": true,\n        \"last\": true,\n        \"number\": 0,\n        \"numberOfElements\": 1,\n        \"pageable\": {\n            \"offset\": 0,\n            \"pageNumber\": 0,\n            \"pageSize\": 5,\n            \"paged\": true,\n            \"sort\": {\n                \"empty\": true,\n                \"sorted\": false,\n                \"unsorted\": true\n            },\n            \"unpaged\": false\n        },\n        \"size\": 5,\n        \"sort\": {\n            \"empty\": true,\n            \"sorted\": false,\n            \"unsorted\": true\n        },\n        \"totalElements\": 1,\n        \"totalPages\": 1\n    },\n    \"timestamp\": \"2026-04-03T21:04:10.177916\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Test 16:Admin Updates Record",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Test 16:Admin Updates Record",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"amount\": 90000.00,\n  \"type\": \"INCOME\",\n  \"category\": \"Salary\",\n  \"date\": \"2026-04-01\",\n  \"description\": \"Base + Bonus\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8082/api/v1/records/838d96f7-cddb-40fc-b9b1-cc855e892b0b",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "v1",
+                    "records",
+                    "838d96f7-cddb-40fc-b9b1-cc855e892b0b"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 15:37:37 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Record updated successfully\",\n    \"data\": {\n        \"id\": \"838d96f7-cddb-40fc-b9b1-cc855e892b0b\",\n        \"userId\": \"a0bfa9b6-b0dd-467b-96eb-1b706e059a1d\",\n        \"amount\": 90000,\n        \"type\": \"INCOME\",\n        \"category\": \"Salary\",\n        \"date\": \"2026-04-01\",\n        \"description\": \"Base + Bonus\",\n        \"deleted\": false\n    },\n    \"timestamp\": \"2026-04-03T21:07:37.106194\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Test 17:RBAC Failure - Analyst Updates Record",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Test 17:RBAC Failure - Analyst Updates Record",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"amount\": 90000.00,\n  \"type\": \"INCOME\",\n  \"category\": \"Salary\",\n  \"date\": \"2026-04-01\",\n  \"description\": \"Base + Bonus\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8082/api/v1/records/838d96f7-cddb-40fc-b9b1-cc855e892b0b",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "v1",
+                    "records",
+                    "838d96f7-cddb-40fc-b9b1-cc855e892b0b"
+                  ]
+                }
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 15:39:10 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": false,\n    \"message\": \"You do not have permission to perform this action\",\n    \"data\": null,\n    \"timestamp\": \"2026-04-03T21:09:10.606551\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Test 18:RBAC Failure - Viewer Updates Record",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Test 18:RBAC Failure - Viewer Updates Record",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "\n  {\"amount\": 90000.00,\n  \"type\": \"INCOME\",\n  \"category\": \"Salary\",\n  \"date\": \"2026-04-01\",\n  \"description\": \"Base + Bonus\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8082/api/v1/records/838d96f7-cddb-40fc-b9b1-cc855e892b0b",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "v1",
+                    "records",
+                    "838d96f7-cddb-40fc-b9b1-cc855e892b0b"
+                  ]
+                }
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 15:40:40 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": false,\n    \"message\": \"You do not have permission to perform this action\",\n    \"data\": null,\n    \"timestamp\": \"2026-04-03T21:10:40.932128\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Test 19:RBAC Failure - Viewer Deletes Record",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Test 19:RBAC Failure - Viewer Deletes Record",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/v1/records/b5edb5af-6a02-4f4a-a5d0-46bf638abcce",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "v1",
+                    "records",
+                    "b5edb5af-6a02-4f4a-a5d0-46bf638abcce"
+                  ]
+                }
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 15:42:12 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": false,\n    \"message\": \"You do not have permission to perform this action\",\n    \"data\": null,\n    \"timestamp\": \"2026-04-03T21:12:12.231604\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Test 20: RBAC Failure - Analyst Deletes Record",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Test 20: RBAC Failure - Analyst Deletes Record",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/v1/records/b5edb5af-6a02-4f4a-a5d0-46bf638abcce",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "v1",
+                    "records",
+                    "b5edb5af-6a02-4f4a-a5d0-46bf638abcce"
+                  ]
+                }
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 15:43:14 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": false,\n    \"message\": \"You do not have permission to perform this action\",\n    \"data\": null,\n    \"timestamp\": \"2026-04-03T21:13:14.397872\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Test 21:Admin Soft-Deletes Record",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Test 21:Admin Soft-Deletes Record",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/v1/records/b5edb5af-6a02-4f4a-a5d0-46bf638abcce",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "v1",
+                    "records",
+                    "b5edb5af-6a02-4f4a-a5d0-46bf638abcce"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 15:46:52 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Record deleted securely\",\n    \"data\": null,\n    \"timestamp\": \"2026-04-03T21:16:52.227742\"\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dashboard-service",
+      "item": [
+        {
+          "name": "Test 22:Admin Views Dashboard",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Test 22:Admin Views Dashboard",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8083/api/v1/dashboard/summary",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8083",
+                  "path": [
+                    "api",
+                    "v1",
+                    "dashboard",
+                    "summary"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 15:49:14 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Dashboard summary generated successfully\",\n    \"data\": {\n        \"totalIncome\": 180000,\n        \"totalExpenses\": 4100,\n        \"netBalance\": 175900,\n        \"expenseByCategory\": [\n            {\n                \"category\": \"Rent\",\n                \"totalAmount\": 2400\n            },\n            {\n                \"category\": \"Travel\",\n                \"totalAmount\": 1550\n            },\n            {\n                \"category\": \"Food\",\n                \"totalAmount\": 150\n            }\n        ],\n        \"recentActivity\": [\n            {\n                \"amount\": 1550,\n                \"category\": \"Travel\",\n                \"date\": \"2026-04-03\",\n                \"id\": \"e468284b-d786-4d13-a21e-d40fdbcf3b98\",\n                \"type\": \"EXPENSE\",\n                \"userId\": \"ce6939a7-d467-4040-89c7-a461aa02e7c0\"\n            },\n            {\n                \"amount\": 1200,\n                \"category\": \"Rent\",\n                \"date\": \"2026-04-02\",\n                \"id\": \"3a1fe914-9fa1-4aee-908d-00e2e5ef5e9e\",\n                \"type\": \"EXPENSE\",\n                \"userId\": \"a0bfa9b6-b0dd-467b-96eb-1b706e059a1d\"\n            },\n            {\n                \"amount\": 150,\n                \"category\": \"Food\",\n                \"date\": \"2026-04-02\",\n                \"id\": \"5700af6f-693c-45e6-84ff-af79e41c7cd2\",\n                \"type\": \"EXPENSE\",\n                \"userId\": \"8992b008-d26c-4dbd-a33c-b15d5af7904b\"\n            }\n        ],\n        \"monthlyTrends\": [\n            {\n                \"month\": 4,\n                \"year\": 2026,\n                \"totalIncome\": 180000,\n                \"totalExpenses\": 4100\n            }\n        ]\n    },\n    \"timestamp\": \"2026-04-03T21:19:13.997999\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Test 23:Analyst Views Dashboard",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Test 23:Analyst Views Dashboard",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8083/api/v1/dashboard/summary",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8083",
+                  "path": [
+                    "api",
+                    "v1",
+                    "dashboard",
+                    "summary"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 15:50:32 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Dashboard summary generated successfully\",\n    \"data\": {\n        \"totalIncome\": 180000,\n        \"totalExpenses\": 4100,\n        \"netBalance\": 175900,\n        \"expenseByCategory\": [\n            {\n                \"category\": \"Rent\",\n                \"totalAmount\": 2400\n            },\n            {\n                \"category\": \"Travel\",\n                \"totalAmount\": 1550\n            },\n            {\n                \"category\": \"Food\",\n                \"totalAmount\": 150\n            }\n        ],\n        \"recentActivity\": [\n            {\n                \"amount\": 1550,\n                \"category\": \"Travel\",\n                \"date\": \"2026-04-03\",\n                \"id\": \"e468284b-d786-4d13-a21e-d40fdbcf3b98\",\n                \"type\": \"EXPENSE\",\n                \"userId\": \"ce6939a7-d467-4040-89c7-a461aa02e7c0\"\n            },\n            {\n                \"amount\": 1200,\n                \"category\": \"Rent\",\n                \"date\": \"2026-04-02\",\n                \"id\": \"3a1fe914-9fa1-4aee-908d-00e2e5ef5e9e\",\n                \"type\": \"EXPENSE\",\n                \"userId\": \"a0bfa9b6-b0dd-467b-96eb-1b706e059a1d\"\n            },\n            {\n                \"amount\": 150,\n                \"category\": \"Food\",\n                \"date\": \"2026-04-02\",\n                \"id\": \"5700af6f-693c-45e6-84ff-af79e41c7cd2\",\n                \"type\": \"EXPENSE\",\n                \"userId\": \"8992b008-d26c-4dbd-a33c-b15d5af7904b\"\n            }\n        ],\n        \"monthlyTrends\": [\n            {\n                \"month\": 4,\n                \"year\": 2026,\n                \"totalIncome\": 180000,\n                \"totalExpenses\": 4100\n            }\n        ]\n    },\n    \"timestamp\": \"2026-04-03T21:20:32.281078\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Test 24:Viewer Views Dashboard",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Test 24:Viewer Views Dashboard",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8083/api/v1/dashboard/summary",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8083",
+                  "path": [
+                    "api",
+                    "v1",
+                    "dashboard",
+                    "summary"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 15:51:51 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Dashboard summary generated successfully\",\n    \"data\": {\n        \"totalIncome\": 180000,\n        \"totalExpenses\": 4100,\n        \"netBalance\": 175900,\n        \"expenseByCategory\": [\n            {\n                \"category\": \"Rent\",\n                \"totalAmount\": 2400\n            },\n            {\n                \"category\": \"Travel\",\n                \"totalAmount\": 1550\n            },\n            {\n                \"category\": \"Food\",\n                \"totalAmount\": 150\n            }\n        ],\n        \"recentActivity\": [\n            {\n                \"amount\": 1550,\n                \"category\": \"Travel\",\n                \"date\": \"2026-04-03\",\n                \"id\": \"e468284b-d786-4d13-a21e-d40fdbcf3b98\",\n                \"type\": \"EXPENSE\",\n                \"userId\": \"ce6939a7-d467-4040-89c7-a461aa02e7c0\"\n            },\n            {\n                \"amount\": 1200,\n                \"category\": \"Rent\",\n                \"date\": \"2026-04-02\",\n                \"id\": \"3a1fe914-9fa1-4aee-908d-00e2e5ef5e9e\",\n                \"type\": \"EXPENSE\",\n                \"userId\": \"a0bfa9b6-b0dd-467b-96eb-1b706e059a1d\"\n            },\n            {\n                \"amount\": 150,\n                \"category\": \"Food\",\n                \"date\": \"2026-04-02\",\n                \"id\": \"5700af6f-693c-45e6-84ff-af79e41c7cd2\",\n                \"type\": \"EXPENSE\",\n                \"userId\": \"8992b008-d26c-4dbd-a33c-b15d5af7904b\"\n            }\n        ],\n        \"monthlyTrends\": [\n            {\n                \"month\": 4,\n                \"year\": 2026,\n                \"totalIncome\": 180000,\n                \"totalExpenses\": 4100\n            }\n        ]\n    },\n    \"timestamp\": \"2026-04-03T21:21:51.821764\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Test 25: Admin Suspends Analyst",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Test 25: Admin Suspends Analyst",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"isActive\": false\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/v1/auth/8e4feed2-ec50-462c-9c6c-c97e18848217/status",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "v1",
+                    "auth",
+                    "8e4feed2-ec50-462c-9c6c-c97e18848217",
+                    "status"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 17:49:36 GMT"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=60"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"User account successfully Deactivated\",\n    \"data\": null,\n    \"timestamp\": \"2026-04-03T23:19:36.178336\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Test 26:Suspended Analyst Tries to Login",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Test 26:Suspended Analyst Tries to Login",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"email\": \"viewer1@zorvyn.io\",\n  \"password\": \"Pass123\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/v1/auth/login",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "v1",
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "Pragma",
+                  "value": "no-cache"
+                },
+                {
+                  "key": "Expires",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 03 Apr 2026 17:52:07 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": false,\n    \"message\": \"Account is inactive.\",\n    \"data\": null,\n    \"timestamp\": \"2026-04-03T23:22:07.849567\"\n}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
